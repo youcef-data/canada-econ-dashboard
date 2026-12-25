@@ -20,7 +20,7 @@ An interactive **bilingual (EN/FR)** macroeconomic dashboard analyzing **Canada 
 
 ### Quick Start
 ```bash
-git clone https://github.com/Souhill/canada-econ-dashboard.git
+git clone https://github.com/youcef-data/canada-econ-dashboard.git
 cd canada-econ-dashboard
 python3 -m venv .venv
 source .venv/bin/activate
@@ -67,7 +67,7 @@ Un tableau de bord macroéconomique **interactif et bilingue (FR/EN)** analysant
 
 ### Lancement rapide
 ```bash
-git clone https://github.com/Souhill/canada-econ-dashboard.git
+git clone https://github.com/youcef-data/canada-econ-dashboard.git
 cd canada-econ-dashboard
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
